@@ -1,0 +1,28 @@
+.blog{
+    color: #7C4EE4;
+
+}
+
+.button{
+    background-color: #7C4EE4;
+}
+.background{
+    background-color: #7C4EE4;
+    color: white;
+}
+.AI h5{
+    font-family: raleway;
+}
+.AI h1{
+    color: white;
+}
+@font-face {
+    font-family: raleway;
+    src: url(./font/Raleway-VariableFont_wght.ttf);
+}
+.herosection1{
+    padding: 30 70px;
+}
+.font{
+    font-family: raleway;
+}
